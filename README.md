@@ -67,6 +67,7 @@ DSA
 | [0035-search-insert-position](https://github.com/Anuj-uniyal/DSA/tree/master/0035-search-insert-position) |
 | [0051-n-queens](https://github.com/Anuj-uniyal/DSA/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Anuj-uniyal/DSA/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0063-unique-paths-ii) |
 | [0090-subsets-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Anuj-uniyal/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0347-top-k-frequent-elements](https://github.com/Anuj-uniyal/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -176,6 +177,7 @@ DSA
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0063-unique-paths-ii) |
 | [0999-available-captures-for-rook](https://github.com/Anuj-uniyal/DSA/tree/master/0999-available-captures-for-rook) |
 ## Simulation
 |  |
@@ -224,6 +226,7 @@ DSA
 | ------- |
 | [0055-jump-game](https://github.com/Anuj-uniyal/DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
 ## DP on Trees
 |  |
