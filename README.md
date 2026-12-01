@@ -162,6 +162,7 @@ DSA
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
 | [0973-k-closest-points-to-origin](https://github.com/Anuj-uniyal/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Anuj-uniyal/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -222,6 +223,7 @@ DSA
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Anuj-uniyal/DSA/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
 ## DP on Trees
 |  |
@@ -244,4 +246,8 @@ DSA
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0090-subsets-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
