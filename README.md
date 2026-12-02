@@ -59,6 +59,7 @@ DSA
 | [0111-minimum-depth-of-binary-tree](https://github.com/Anuj-uniyal/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Anuj-uniyal/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Anuj-uniyal/DSA/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Anuj-uniyal/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Anuj-uniyal/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Array
@@ -165,6 +166,7 @@ DSA
 | ------- |
 | [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
+| [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0973-k-closest-points-to-origin](https://github.com/Anuj-uniyal/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Anuj-uniyal/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/Anuj-uniyal/DSA/tree/master/2366-minimum-replacements-to-sort-the-array) |
@@ -228,6 +230,7 @@ DSA
 | [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
+| [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 ## DP on Trees
 |  |
 | ------- |
@@ -253,4 +256,12 @@ DSA
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
