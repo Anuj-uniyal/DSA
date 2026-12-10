@@ -161,6 +161,7 @@ DSA
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Anuj-uniyal/DSA/tree/master/0010-regular-expression-matching) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Anuj-uniyal/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/Anuj-uniyal/DSA/tree/master/0206-reverse-linked-list) |
 ## Math
@@ -176,6 +177,7 @@ DSA
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Anuj-uniyal/DSA/tree/master/0010-regular-expression-matching) |
 | [0072-edit-distance](https://github.com/Anuj-uniyal/DSA/tree/master/0072-edit-distance) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Anuj-uniyal/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Anuj-uniyal/DSA/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
@@ -230,6 +232,7 @@ DSA
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Anuj-uniyal/DSA/tree/master/0010-regular-expression-matching) |
 | [0055-jump-game](https://github.com/Anuj-uniyal/DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0063-unique-paths-ii) |
