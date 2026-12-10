@@ -176,6 +176,7 @@ DSA
 ## String
 |  |
 | ------- |
+| [0072-edit-distance](https://github.com/Anuj-uniyal/DSA/tree/master/0072-edit-distance) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Anuj-uniyal/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Anuj-uniyal/DSA/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 ## Matrix
@@ -233,6 +234,7 @@ DSA
 | [0062-unique-paths](https://github.com/Anuj-uniyal/DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/Anuj-uniyal/DSA/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Anuj-uniyal/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Anuj-uniyal/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
