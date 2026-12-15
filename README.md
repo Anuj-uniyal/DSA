@@ -79,6 +79,7 @@ DSA
 | [0322-coin-change](https://github.com/Anuj-uniyal/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Anuj-uniyal/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Anuj-uniyal/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0416-partition-equal-subset-sum](https://github.com/Anuj-uniyal/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/Anuj-uniyal/DSA/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Anuj-uniyal/DSA/tree/master/0860-lemonade-change) |
 | [0973-k-closest-points-to-origin](https://github.com/Anuj-uniyal/DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -252,6 +253,7 @@ DSA
 | [0198-house-robber](https://github.com/Anuj-uniyal/DSA/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Anuj-uniyal/DSA/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Anuj-uniyal/DSA/tree/master/0416-partition-equal-subset-sum) |
 ## DP on Trees
 |  |
 | ------- |
@@ -282,9 +284,14 @@ DSA
 | ------- |
 | [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Anuj-uniyal/DSA/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Anuj-uniyal/DSA/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Anuj-uniyal/DSA/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Anuj-uniyal/DSA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
