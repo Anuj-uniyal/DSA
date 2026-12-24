@@ -82,6 +82,7 @@ DSA
 | [0349-intersection-of-two-arrays](https://github.com/Anuj-uniyal/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0416-partition-equal-subset-sum](https://github.com/Anuj-uniyal/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/Anuj-uniyal/DSA/tree/master/0455-assign-cookies) |
+| [0740-delete-and-earn](https://github.com/Anuj-uniyal/DSA/tree/master/0740-delete-and-earn) |
 | [0860-lemonade-change](https://github.com/Anuj-uniyal/DSA/tree/master/0860-lemonade-change) |
 | [0973-k-closest-points-to-origin](https://github.com/Anuj-uniyal/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0999-available-captures-for-rook](https://github.com/Anuj-uniyal/DSA/tree/master/0999-available-captures-for-rook) |
@@ -93,6 +94,7 @@ DSA
 | [0347-top-k-frequent-elements](https://github.com/Anuj-uniyal/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Anuj-uniyal/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Anuj-uniyal/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0740-delete-and-earn](https://github.com/Anuj-uniyal/DSA/tree/master/0740-delete-and-earn) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Anuj-uniyal/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Two Pointers
 |  |
@@ -257,6 +259,7 @@ DSA
 | [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Anuj-uniyal/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Anuj-uniyal/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0740-delete-and-earn](https://github.com/Anuj-uniyal/DSA/tree/master/0740-delete-and-earn) |
 | [1137-n-th-tribonacci-number](https://github.com/Anuj-uniyal/DSA/tree/master/1137-n-th-tribonacci-number) |
 ## DP on Trees
 |  |
