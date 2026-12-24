@@ -178,6 +178,7 @@ DSA
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
 | [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0973-k-closest-points-to-origin](https://github.com/Anuj-uniyal/DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1137-n-th-tribonacci-number](https://github.com/Anuj-uniyal/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Anuj-uniyal/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/Anuj-uniyal/DSA/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Anuj-uniyal/DSA/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
@@ -256,6 +257,7 @@ DSA
 | [0279-perfect-squares](https://github.com/Anuj-uniyal/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Anuj-uniyal/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Anuj-uniyal/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [1137-n-th-tribonacci-number](https://github.com/Anuj-uniyal/DSA/tree/master/1137-n-th-tribonacci-number) |
 ## DP on Trees
 |  |
 | ------- |
@@ -264,6 +266,7 @@ DSA
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anuj-uniyal/DSA/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Anuj-uniyal/DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Backtracking
 |  |
 | ------- |
